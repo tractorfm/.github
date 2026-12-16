@@ -1,0 +1,39 @@
+# Tractor (`tractorfm`) — Holy Traction OÜ
+
+Independent software studio building privacy-first mobile apps, developer tools, and focused web products — operated by **Holy Traction OÜ** (Estonia).
+
+---
+
+## Mobile Apps
+
+### [HideMine](https://hidemine.app) — Encrypted Hideouts for iPhone & iPad
+Encrypted photo, video, document, audio, and Markdown note vaults built around zero-knowledge local encryption and plausible deniability — with no user account and no developer content servers.
+
+- **Cryptography:** AES-256-GCM in 1 MiB authenticated chunks, per-file random keys, Argon2id (128 MiB, 4 iterations, 4 lanes) + device Keychain secret via HKDF-SHA256.
+- **Plausible deniability:** Every valid pattern on a 5 × 5 dot grid opens its own hideout (no "wrong pattern" screen, no vault list), plus a dedicated pressure decoy hideout and an optional playable Snake game disguise.
+- **Storage & pricing:** Free for unlimited files and hideouts; optional HideMine Pro (monthly, annual, or one-time Lifetime). Keep hideouts strictly offline on-device or synced encrypted via your own iCloud. *(Android coming soon.)*
+- **Links:** [Website](https://hidemine.app) · [App Store](https://apps.apple.com/app/id6841241818) · [Security Architecture](https://hidemine.app/security/) · [Security Repo](https://github.com/tractorfm/hidemine-security) · [Privacy Policy](https://hidemine.app/privacy/) · [iOS Privacy Guides](https://hidemine.app/articles/)
+
+*More mobile apps coming soon.*
+
+---
+
+## Developer Tools & Web Products
+
+- **[Chatcode](https://chatcode.dev)** ([GitHub](https://github.com/chatcode-lab)) — Remote shell and control plane for running terminal AI coding agents (Claude Code, OpenAI Codex, Antigravity CLI, OpenCode, and more) on your own Linux VPS or macOS machine, accessible from any browser and Telegram.
+- **[SMBuddy](https://smbuddy.co)** — Practical AI integration and managed automation services for small businesses.
+- **[Neat.link](https://neat.link)** — Clean, minimalist single-page link-in-bio hubs under a short personal URL.
+
+---
+
+## Public Repositories & Technical Writing
+
+- **[tractorfm/hidemine-security](https://github.com/tractorfm/hidemine-security)** — HideMine cryptographic specification, Keychain/storage design, and threat model.
+- **[Designing Plausible Deniability on iOS (Dev.to)](https://dev.to/holytraction/designing-plausible-deniability-on-ios-pattern-derived-encrypted-vaults-without-a-master-index-3272)** — Engineering deep-dive into pattern-derived vaults without a master index.
+
+---
+
+## Contact
+
+- HideMine inquiries & security reports: `hey@hidemine.app`
+- General: [tractor.fm](https://tractor.fm)
