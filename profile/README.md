@@ -6,13 +6,14 @@ Independent software studio building privacy-first mobile apps, developer tools,
 
 ## Mobile Apps
 
-### [HideMine](https://hidemine.app) — Encrypted Hideouts for iPhone & iPad
+### [HideMine](https://hidemine.app) — Encrypted Hideouts for iPhone, iPad & Android
 Encrypted photo, video, document, audio, and Markdown note vaults built around zero-knowledge local encryption and plausible deniability — with no user account and no developer content servers.
 
-- **Cryptography:** AES-256-GCM in 1 MiB authenticated chunks, per-file random keys, Argon2id (128 MiB, 4 iterations, 4 lanes) + device Keychain secret via HKDF-SHA256.
+- **Cryptography:** AES-256-GCM in 1 MiB authenticated chunks, per-file random keys, Argon2id (128 MiB, 4 iterations, 4 lanes) + device Keychain/Keystore secret via HKDF-SHA256.
+- **Open source:** The complete Swift and Kotlin encryption core, with its tests and file format spec, is published under Apache 2.0 at [tractorfm/hidemine-security](https://github.com/tractorfm/hidemine-security).
 - **Plausible deniability:** Every valid pattern on a 5 × 5 dot grid opens its own hideout (no "wrong pattern" screen, no vault list), plus a dedicated pressure decoy hideout and an optional playable Snake game disguise.
-- **Storage & pricing:** Free for unlimited files and hideouts; optional HideMine Pro (monthly, annual, or one-time Lifetime). Keep hideouts strictly offline on-device or synced encrypted via your own iCloud. *(Android coming soon.)*
-- **Links:** [Website](https://hidemine.app) · [App Store](https://apps.apple.com/app/id6841241818) · [Security Architecture](https://hidemine.app/security/) · [Security Repo](https://github.com/tractorfm/hidemine-security) · [Privacy Policy](https://hidemine.app/privacy/) · [iOS Privacy Guides](https://hidemine.app/articles/)
+- **Storage & pricing:** Free for unlimited files and hideouts; optional HideMine Pro (monthly, annual, or one-time Lifetime). Keep hideouts strictly offline on-device or synced encrypted via your own iCloud or Google Drive.
+- **Links:** [Website](https://hidemine.app) · [App Store](https://apps.apple.com/app/id6841241818) · [Google Play](https://play.google.com/store/apps/details?id=fm.tractor.hidemine) · [Security Architecture](https://hidemine.app/security/) · [Encryption Core Source Code](https://github.com/tractorfm/hidemine-security) · [Privacy Policy](https://hidemine.app/privacy/) · [iOS Privacy Guides](https://hidemine.app/articles/)
 
 *More mobile apps coming soon.*
 
@@ -28,7 +29,7 @@ Encrypted photo, video, document, audio, and Markdown note vaults built around z
 
 ## Public Repositories & Technical Writing
 
-- **[tractorfm/hidemine-security](https://github.com/tractorfm/hidemine-security)** — HideMine cryptographic specification, Keychain/storage design, and threat model.
+- **[tractorfm/hidemine-security](https://github.com/tractorfm/hidemine-security)** — Source code of HideMine's encryption core in Swift and Kotlin (Apache 2.0), with tests, cross-platform fixtures, the file format spec, and the threat model.
 - **[Designing Plausible Deniability on iOS (Dev.to)](https://dev.to/holytraction/designing-plausible-deniability-on-ios-pattern-derived-encrypted-vaults-without-a-master-index-3272)** — Engineering deep-dive into pattern-derived vaults without a master index.
 - **[Chatcode Security & Gateway Architecture](https://chatcode.dev/docs/security)** ([Gateway Docs](https://chatcode.dev/docs/gateway)) — Outbound-only WebSocket gateway, real `tmux` session persistence, and honest trust boundaries for remote Claude Code & Codex.
 - **[Why We Wrapped tmux & Built a Transcript-Driven Telegram Bridge (Dev.to)](https://dev.to/holytraction/why-we-wrapped-tmux-and-built-a-transcript-driven-telegram-bridge-for-running-claude-code-and-3jp4)** — Architecture deep-dive on running Claude Code and Codex remotely without vendor lock-in.
