@@ -32,6 +32,8 @@ Encrypted photo, video, document, audio, and Markdown note vaults built around z
 - **[tractorfm/hidemine-security](https://github.com/tractorfm/hidemine-security)** — Source code of HideMine's encryption core in Swift and Kotlin (Apache 2.0), with tests, cross-platform fixtures, the file format spec, and the threat model.
 - **[Designing Plausible Deniability on iOS (Dev.to)](https://dev.to/holytraction/designing-plausible-deniability-on-ios-pattern-derived-encrypted-vaults-without-a-master-index-3272)** — Engineering deep-dive into pattern-derived vaults without a master index.
 - **[Chatcode Security & Gateway Architecture](https://chatcode.dev/docs/security)** ([Gateway Docs](https://chatcode.dev/docs/gateway)) — Outbound-only WebSocket gateway, real `tmux` session persistence, and honest trust boundaries for remote Claude Code & Codex.
+- **[chatcode-lab/chatcode-protocol](https://github.com/chatcode-lab/chatcode-protocol)** — Public Chatcode wire-protocol JSON Schemas, binary PTY frame spec, and security/trust model (MIT).
+- **[chatcode-lab/claude-safe-hooks](https://github.com/chatcode-lab/claude-safe-hooks)** — Zero-dependency Claude Code safety presets, `PreToolUse` guardrails, `PermissionRequest` phone/Telegram notifications, and `tmux` launcher (MIT).
 - **[Why We Wrapped tmux & Built a Transcript-Driven Telegram Bridge (Dev.to)](https://dev.to/holytraction/why-we-wrapped-tmux-and-built-a-transcript-driven-telegram-bridge-for-running-claude-code-and-3jp4)** — Architecture deep-dive on running Claude Code and Codex remotely without vendor lock-in.
 
 ---
