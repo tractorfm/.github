@@ -22,13 +22,14 @@ Encrypted photo, video, document, audio, and Markdown note vaults built around z
 ## Developer Tools & Web Products
 
 - **[Chatcode](https://chatcode.dev)** ([GitHub](https://github.com/chatcode-lab)) — Remote shell and control plane for running terminal AI coding agents (Claude Code, OpenAI Codex, Antigravity CLI, OpenCode, and more) on your own Linux VPS or macOS machine, accessible from any browser and Telegram.
-- **[SMBuddy](https://smbuddy.co)** — Practical AI integration and managed automation services for small businesses.
+- **[SMBuddy](https://smbuddy.co)** ([GitHub](https://github.com/tractorfm/smbuddy) · [Technical SEO & AEO](https://smbuddy.co/seo-aeo/) · [Security & Ownership](https://smbuddy.co/security/) · [Guides](https://smbuddy.co/articles/)) — Subscription AI integration and personalized AI-built internal tools for small businesses ($6,000/mo flat, pause anytime up to 180 days), deployed 100% inside client-owned accounts and VPS infrastructure (n8n, OpenClaw, chatcode.dev, WhatsApp/Telegram bots, lightweight CRMs, dashboards, SEO/AEO workers).
 - **[Neat.link](https://neat.link)** — Clean, minimalist single-page link-in-bio hubs under a short personal URL.
 
 ---
 
 ## Public Repositories & Technical Writing
 
+- **[tractorfm/smbuddy](https://github.com/tractorfm/smbuddy)** — SMBuddy website, Cloudflare Pages `Accept: text/markdown` middleware, `/llms.txt`, synced JSON-LD, and practical small-business AI automation & AEO guides.
 - **[tractorfm/hidemine-security](https://github.com/tractorfm/hidemine-security)** — Source code of HideMine's encryption core in Swift and Kotlin (Apache 2.0), with tests, cross-platform fixtures, the file format spec, and the threat model.
 - **[Designing Plausible Deniability on iOS (Dev.to)](https://dev.to/holytraction/designing-plausible-deniability-on-ios-pattern-derived-encrypted-vaults-without-a-master-index-3272)** — Engineering deep-dive into pattern-derived vaults without a master index.
 - **[Chatcode Security & Gateway Architecture](https://chatcode.dev/docs/security)** ([Gateway Docs](https://chatcode.dev/docs/gateway)) — Outbound-only WebSocket gateway, real `tmux` session persistence, and honest trust boundaries for remote Claude Code & Codex.
